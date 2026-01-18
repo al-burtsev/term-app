@@ -1,7 +1,8 @@
+import type { ITermListProps } from '../types/types'
 const useTermsLocalStorage = () => {
     const savedTerms = localStorage.getItem('terms')
 
-    const saveTerms = (terms) => {
+    const saveTerms = (terms: ITermListProps) => {
         localStorage.setItem('terms', JSON.stringify(terms))
     }
 
